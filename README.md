@@ -1,12 +1,24 @@
-# React + Vite
+# Learning Management System (LMS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web-based **Learning Management System (LMS)** built with **React + Vite + Tailwind CSS**.  
+This project was created as part of my training at Intel in June, where I learned about datasets, ML models, and full-stack development.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- 👩‍🏫 **Educator Dashboard** – Add and manage courses, track enrolled students.
+- 🎓 **Student Portal** – Browse, search, and enroll in courses.
+- 📹 **Video Player** – Stream course content with a clean UI.
+- 🔎 **Search & Filters** – Find courses quickly.
+- 📊 **Responsive Design** – Works on desktop and mobile.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+- **Frontend:** React, Vite, Tailwind CSS
+- **State Management:** React Context API
+- **Other Tools:** ESLint, PostCSS
+
+---
+
+## 📂 Project Structure
